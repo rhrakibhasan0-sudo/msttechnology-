@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Rakib Hasan | Founder - MST Technology</title>
+    
+    <!-- Google Fonts: Hind Siliguri (Bengali) & Plus Jakarta Sans (English) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', '"Plus Jakarta Sans"', 'sans-serif'],
+                        en: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                        },
+                        accent: {
+                            500: '#10b981',
+                            600: '#059669',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased selection:bg-brand-600 selection:text-white overflow-x-hidden transition-colors duration-300">
+
+    <!-- ==================== 1. STICKY NAVIGATION BAR ==================== -->
+    <header class="sticky top-0 z-50 w-full backdrop-blur-md bg-white/85 dark:bg-slate-900/85 border-b border-slate-200/80 dark:border-slate-800 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-2.5 group focus:outline-none">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-600 to-indigo-700 flex items-center justify-center text-white font-en font-extrabold text-xl shadow-md group-hover:scale-105 transition-transform">
+                        M
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-en font-bold text-lg sm:text-xl tracking-tight text-slate-900 dark:text-white leading-none">
+                            MST <span class="text-brand-600 dark:text-brand-500">Technology</span>
+                        </span>
+                        <span class="text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5">MD Rakib Hasan</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-base font-medium">
+                    <a href="#home" class="nav-link text-slate-700 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">হোম</a>
+                    <a href="#about" class="nav-link text-slate-700 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">আমার সম্পর্কে</a>
+                    <a href="#services" class="nav-link text-slate-700 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">সেবাসমূহ</a>
+                    <a href="#portfolio" class="nav-link text-slate-700 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">প্রজেক্ট/পোর্টফোলিও</a>
+                    <a href="#skills" class="nav-link text-slate-700 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">দক্ষতা</a>
+                    <a href="#contact" class="nav-link text-slate-700 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">যোগাযোগ</a>
+                </nav>
+
+                <!-- Right Controls: Theme Toggle & Mobile Menu Button -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- Dark / Light Mode Toggle -->
+                    <button id="theme-toggle" aria-label="থিম পরিবর্তন করুন" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-400 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors focus:outline-none">
+                        <i id="theme-icon" class="fa-solid fa-moon text-lg"></i>
+                    </button>
+
+                    <!-- Desktop CTA Button -->
+                    <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-medium text-sm shadow-sm transition-all">
+                        <span>সেবা নিন</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+
+                    <!-- Mobile Hamburger Button -->
+                    <button id="mobile-menu-btn" aria-label="মেনু খুলুন" class="lg:hidden p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 focus:outline-none">
+                        <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-6 shadow-xl">
+            <nav class="flex flex-col space-y-2 text-base font-medium">
+                <a href="#home" class="mobile-nav-link px-4 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">হোম</a>
+                <a href="#about" class="mobile-nav-link px-4 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">আমার সম্পর্কে</a>
+                <a href="#services" class="mobile-nav-link px-4 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">সেবাসমূহ</a>
+                <a href="#portfolio" class="mobile-nav-link px-4 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">প্রজেক্ট/পোর্টফোলিও</a>
+                <a href="#skills" class="mobile-nav-link px-4 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">দক্ষতা</a>
+                <a href="#contact" class="mobile-nav-link px-4 py-3 rounded-xl bg-brand-600 text-white text-center font-semibold mt-2">আমার সাথে যোগাযোগ করুন</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== 2. HERO SECTION ==================== -->
+        <section id="home" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden">
+            <!-- Decorative Background Gradients -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-6xl h-96 bg-gradient-to-tr from-brand-500/10 via-indigo-500/10 to-emerald-500/10 blur-3xl -z-10 rounded-full"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left Column: Intro & CTAs -->
+                    <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                        <!-- Badge -->
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-50 dark:bg-brand-900/30 border border-brand-200 dark:border-brand-700/50 text-brand-700 dark:text-brand-300 text-sm font-medium">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                            <span>Founder, MST Technology • Joynagar Bazar,Kashiani,Gopalgonj.</span>
+                        </div>
+
+                        <!-- Main Headline -->
+                        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold text-slate-900 dark:text-white leading-tight">
+                            আমি <span class="font-en text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-indigo-600 dark:from-brand-400 dark:to-indigo-400">MD Rakib Hasan</span>
+                            <span class="block text-xl sm:text-3xl lg:text-4xl font-semibold text-slate-700 dark:text-slate-300 mt-3">
+                                ডিজিটাল আইটি সলিউশন ও স্মার্ট ই-সেবা বিশেষজ্ঞ
+                            </span>
+                        </h1>
+
+                        <!-- Subheadline / Bio -->
+                        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                            আধুনিক <strong>ওয়েবসাইট ও অ্যান্ড্রয়েড অ্যাপ ডেভেলপমেন্ট</strong>, <strong>ডিজিটাল মার্কেটিং</strong> এবং দ্রুততম <strong>ভূমি ও নাগরিক ই-সেবা</strong> (অনলাইন নামজারি, খাজনা, পর্চা, NID, জন্ম নিবন্ধন, ট্রেড লাইসেন্স, e-TIN) প্রদানের মাধ্যমে আপনার ব্যক্তিগত ও ব্যবসায়িক কাজকে আরও সহজ ও ডিজিটাল করতে আমি সর্বদা পাশে আছি।
+                        </p>
+
+                        <!-- Action Buttons -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                            <a href="#contact" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-base shadow-lg shadow-brand-600/25 flex items-center justify-center gap-2.5 transition-all hover:-translate-y-0.5">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>আমার সাথে যোগাযোগ করুন</span>
+                            </a>
+                            <a href="#services" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-white border border-slate-200 dark:border-slate-700 font-semibold text-base flex items-center justify-center gap-2.5 transition-all">
+                                <i class="fa-solid fa-layer-group text-brand-600 dark:text-brand-400"></i>
+                                <span>সেবাসমূহ দেখুন</span>
+                            </a>
+                        </div>
+
+                        <!-- Quick Trust Badges -->
+                        <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-sm text-slate-600 dark:text-slate-400">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-500"></i>
+                                <span>ওয়েব ও মোবাইল অ্যাপ</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-500"></i>
+                                <span>ভূমি ও সরকারি ই-সেবা</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-500"></i>
+                                <span>ডিজিটাল মার্কেটিং</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Sleek Geometric Profile Card -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-full max-w-md animate-float">
+                            <!-- Geometric Background Accent -->
+                            <div class="absolute -inset-2 bg-gradient-to-r from-brand-600 to-emerald-500 rounded-3xl blur-lg opacity-30 dark:opacity-40"></div>
+                            
+                            <!-- Main Profile Card -->
+                            <div class="relative bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl">
+                                <!-- Top Window Dots & Status -->
+                                <div class="flex items-center justify-between mb-6">
+                                    <div class="flex items-center gap-1.5">
+                                        <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                                        <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                                        <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+                                    </div>
+                                    <span class="font-en text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800">
+                                        Available for Projects
+                                    </span>
+                                </div>
+
+                                <!-- Profile Avatar Placeholder with Tech Geometric Rings -->
+                                <div class="relative w-36 h-36 mx-auto mb-5">
+                                    <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-brand-600 to-indigo-500 p-1 shadow-lg">
+                                        <div class="w-full h-full rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center overflow-hidden">
+                                            <img src="https://placehold.co/300x300/1e3a8a/ffffff?text=MD+Rakib" 
+                                                 alt="MD Rakib Hasan" 
+                                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                                                 class="w-full h-full object-cover">
+                                            <div class="hidden w-full h-full items-center justify-center bg-brand-700 text-white font-en font-bold text-3xl">
+                                                RH
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Verified Badge -->
+                                    <div class="absolute bottom-1 right-1 w-9 h-9 rounded-full bg-brand-600 border-4 border-white dark:border-slate-900 flex items-center justify-center text-white text-xs shadow">
+                                        <i class="fa-solid fa-check"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Name & Designation -->
+                                <div class="text-center space-y-1">
+                                    <h2 class="font-en text-2xl font-bold text-slate-900 dark:text-white">MD Rakib Hasan</h2>
+                                    <p class="text-brand-600 dark:text-brand-400 font-semibold text-sm">Founder, MST Technology</p>
+                                    <p class="text-xs text-slate-500 dark:text-slate-400 flex items-center justify-center gap-1.5 pt-1">
+                                        <i class="fa-solid fa-location-dot text-rose-500"></i>
+                                        <span>Joynagar Bazar,Kashiani,Gopalgonj</span>
+                                    </p>
+                                </div>
+
+                                <!-- Mini Tech Stack & Service Pills inside Card -->
+                                <div class="mt-6 pt-6 border-t border-slate-100 dark:border-slate-800 grid grid-cols-2 gap-3 text-xs">
+                                    <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700/60 flex items-center gap-2.5">
+                                        <div class="w-8 h-8 rounded-lg bg-brand-100 dark:bg-brand-900/50 text-brand-600 dark:text-brand-400 flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-code"></i>
+                                        </div>
+                                        <div>
+                                            <p class="font-semibold text-slate-800 dark:text-slate-200">IT & Software</p>
+                                            <p class="text-slate-500 dark:text-slate-400">Web & App Dev</p>
+                                        </div>
+                                    </div>
+                                    <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700/60 flex items-center gap-2.5">
+                                        <div class="w-8 h-8 rounded-lg bg-emerald-100 dark:bg-emerald-900/50 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-file-shield"></i>
+                                        </div>
+                                        <div>
+                                            <p class="font-semibold text-slate-800 dark:text-slate-200">Smart E-Service</p>
+                                            <p class="text-slate-500 dark:text-slate-400">Land & Govt Portal</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 3. ABOUT ME & HIGHLIGHTS SECTION ==================== -->
+        <section id="about" class="py-16 md:py-24 bg-white dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Bio Content -->
+                    <div class="lg:col-span-6 space-y-5">
+                        <span class="text-brand-600 dark:text-brand-400 font-semibold text-sm uppercase tracking-wider">আমার সম্পর্কে</span>
+                        <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white leading-snug">
+                            প্রযুক্তি ও ডিজিটাল সেবার সমন্বয়ে একটি নির্ভরযোগ্য নাম — <span class="font-en text-brand-600 dark:text-brand-400">MST Technology</span>
+                        </h2>
+                        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
+                            আসসালামু আলাইকুম। আমি <strong>মোঃ রাকিব হাসান</strong>, <strong>MST Technology</strong>-এর প্রতিষ্ঠাতা (Founder)। আমাদের মূল লক্ষ্য হলো আধুনিক তথ্যপ্রযুক্তির ব্যবহার করে সাধারণ মানুষ এবং ব্যবসায়ীদের জন্য দ্রুত, নির্ভুল ও ঝামেলাহীন ডিজিটাল সেবা নিশ্চিত করা।
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed">
+                            একদিকে যেমন আমরা ব্যবসা ও প্রতিষ্ঠানের জন্য আধুনিক ওয়েবসাইট, অ্যান্ড্রয়েড মোবাইল অ্যাপ এবং ডিজিটাল মার্কেটিং সলিউশন তৈরি করি; অন্যদিকে সাধারণ নাগরিকদের জন্য ভূমি সংক্রান্ত জটিল অনলাইন কাজ (নামজারি, খাজনা, খতিয়ান/পর্চা) এবং সরকারি-বেসরকারি সকল অনলাইন আবেদন অত্যন্ত যত্ন ও বিশ্বস্ততার সাথে সম্পন্ন করে থাকি।
+                        </p>
+                    </div>
+
+                    <!-- 4 Key Highlight Cards -->
+                    <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                        <!-- Card 1 -->
+                        <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/70 hover:border-brand-500 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-brand-600/10 dark:bg-brand-500/20 text-brand-600 dark:text-brand-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-headset"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-1.5">সম্পূর্ণ ডিজিটাল সাপোর্ট</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">একই ছাদের নিচে আইটি ডেভেলপমেন্ট থেকে শুরু করে সকল অনলাইন ও নাগরিক সেবার পূর্ণাঙ্গ সমাধান।</p>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/70 hover:border-emerald-500 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-600/10 dark:bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-bolt"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-1.5">দ্রুততম অনলাইন সেবা</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">সময়ের মূল্য দিয়ে নির্ধারিত সময়ের মধ্যে নির্ভুলভাবে আবেদন ও ডকুমেন্ট ডেলিভারি।</p>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/70 hover:border-indigo-500 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-indigo-600/10 dark:bg-indigo-500/20 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-1.5">ওয়েব ও অ্যাপ ডেভেলপমেন্ট</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">মোবাইল ও ডেস্কটপ বান্ধব আধুনিক ওয়েবসাইট এবং কাস্টম অ্যান্ড্রয়েড অ্যাপ তৈরি।</p>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/70 hover:border-amber-500 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-amber-600/10 dark:bg-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-1.5">শতভাগ বিশ্বস্ততা ও গোপনীয়তা</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">গ্রাহকের ব্যক্তিগত তথ্য ও গুরুত্বপূর্ণ দলিলপত্রের সর্বোচ্চ নিরাপত্তা ও গোপনীয়তা রক্ষা।</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 4. SERVICES SECTION (MST TECHNOLOGY) ==================== -->
+        <section id="services" class="py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+                    <span class="text-brand-600 dark:text-brand-400 font-semibold text-sm uppercase tracking-wider">আমাদের সেবাসমূহ</span>
+                    <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white">
+                        <span class="font-en">MST Technology</span>-এর আধুনিক ডিজিটাল ও ই-সেবা
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-base">
+                        আপনার ব্যবসার ডিজিটাল রূপান্তর থেকে শুরু করে দৈনন্দিন নাগরিক ও ভূমি সংক্রান্ত সকল অনলাইন কাজ আমরা পেশাদারিত্বের সাথে সম্পন্ন করি।
+                    </p>
+                </div>
+
+                <!-- Services Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                    
+                    <!-- Service 1: Web Design & Development -->
+                    <div class="bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-globe"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">ওয়েবসাইট ডেভেলপমেন্ট</h3>
+                            <p class="font-en text-xs font-semibold text-blue-600 dark:text-blue-400 mb-3">Web Design & Development</p>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-5">
+                                ব্যবসা, প্রতিষ্ঠান, ই-কমার্স, নিউজ পোর্টাল বা ব্যক্তিগত পোর্টফোলিওর জন্য দৃষ্টিনন্দন, দ্রুতগতির এবং মোবাইল রেসপন্সিভ ওয়েবসাইট তৈরি।
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+                            <span>HTML, CSS, JS, Modern UI</span>
+                            <a href="#contact" class="text-brand-600 dark:text-brand-400 hover:underline font-semibold">অর্ডার করুন →</a>
+                        </div>
+                    </div>
+
+                    <!-- Service 2: Android App Development -->
+                    <div class="bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-emerald-50 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-brands fa-android"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">অ্যান্ড্রয়েড অ্যাপ ডেভেলপমেন্ট</h3>
+                            <p class="font-en text-xs font-semibold text-emerald-600 dark:text-emerald-400 mb-3">Android Mobile Apps</p>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-5">
+                                আপনার ব্যবসা বা অনলাইন সেবার জন্য ইউজার-ফ্রেন্ডলি কাস্টম অ্যান্ড্রয়েড মোবাইল অ্যাপ্লিকেশন এবং ওয়েব-টু-অ্যাপ সলিউশন ডেভেলপমেন্ট।
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+                            <span>Custom UI, Smooth UX</span>
+                            <a href="#contact" class="text-brand-600 dark:text-brand-400 hover:underline font-semibold">অর্ডার করুন →</a>
+                        </div>
+                    </div>
+
+                    <!-- Service 3: Digital Marketing -->
+                    <div class="bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-purple-50 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-bullhorn"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">ডিজিটাল মার্কেটিং ও সোশ্যাল মিডিয়া</h3>
+                            <p class="font-en text-xs font-semibold text-purple-600 dark:text-purple-400 mb-3">Digital Marketing & Branding</p>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-5">
+                                ফেসবুক পেজ সেটআপ ও বুস্টিং, টার্গেটেড অ্যাড ক্যাম্পেইন, ব্র্যান্ড প্রমোশন এবং অনলাইন সেলস বৃদ্ধির কার্যকরী ডিজিটাল মার্কেটিং সেবা।
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+                            <span>Meta Ads, SEO, Page Setup</span>
+                            <a href="#contact" class="text-brand-600 dark:text-brand-400 hover:underline font-semibold">অর্ডার করুন →</a>
+                        </div>
+                    </div>
+
+                    <!-- Service 4: Land & Citizen E-Services -->
+                    <div class="bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between md:col-span-1 lg:col-span-1">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-amber-50 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-landmark"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">ভূমি ও নাগরিক ই-সেবা</h3>
+                            <p class="font-en text-xs font-semibold text-amber-600 dark:text-amber-400 mb-3">Smart Land & Document E-Services</p>
+                            <ul class="text-slate-600 dark:text-slate-400 text-sm space-y-2 mb-5">
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1"></i><span>অনলাইন ই-নামজারি (Mutation) আবেদন</span></li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1"></i><span>অনলাইন ভূমি উন্নয়ন কর (খাজনা) পরিশোধ</span></li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1"></i><span>বি,আর.এস / আর,এস / এস.এ / সি.এস খতিয়ান, মৌজা নকশা ও পর্চা উত্তোলন</span></li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-500 mt-1"></i><span>পুরনো দলিল ও কাগজপত্র ডিজিটাইজেশন</span></li>
+                            </ul>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+                            <span>নির্ভুল ও দ্রুত প্রসেসিং</span>
+                            <a href="#contact" class="text-brand-600 dark:text-brand-400 hover:underline font-semibold">সেবা নিন →</a>
+                        </div>
+                    </div>
+
+                    <!-- Service 5: Govt & Institutional Applications -->
+                    <div class="bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between md:col-span-2 lg:col-span-2">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-id-card"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">সরকারি ও প্রাতিষ্ঠানিক অনলাইন আবেদন</h3>
+                            <p class="font-en text-xs font-semibold text-rose-600 dark:text-rose-400 mb-3">Citizen Portal & Official Applications</p>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">
+                                সকল ধরনের সরকারি, প্রাতিষ্ঠানিক ও ব্যবসায়িক অনলাইন নিবন্ধন ও সংশোধন সেবা অত্যন্ত যত্নসহকারে সম্পন্ন করা হয়:
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-700 dark:text-slate-300 mb-5">
+                                <div class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                                    <i class="fa-solid fa-circle-dot text-brand-600 text-xs"></i>
+                                    <span>জাতীয় পরিচয়পত্র (NID) নতুন ও সংশোধন এর আবেদন</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                                    <i class="fa-solid fa-circle-dot text-brand-600 text-xs"></i>
+                                    <span>অনলাইন জন্ম ও মৃত্যু নিবন্ধন আবেদন</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                                    <i class="fa-solid fa-circle-dot text-brand-600 text-xs"></i>
+                                    <span>ই-পাসপোর্ট (e-Passport) ও পুলিশ ক্লিয়ারেন্স এর আবেদন</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                                    <i class="fa-solid fa-circle-dot text-brand-600 text-xs"></i>
+                                    <span>ই-টিন (e-TIN) সার্টিফিকেট ও ট্রেড লাইসেন্স এবং রিটার্ন দাখিল</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 sm:col-span-2">
+                                    <i class="fa-solid fa-circle-dot text-brand-600 text-xs"></i>
+                                    <span>সকল সরকারি-বেসরকারি চাকরি ও বিশ্ববিদ্যালয় ভর্তি আবেদন</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+                            <span>১০০% সঠিক তথ্য যাচাইপূর্বক আবেদন</span>
+                            <a href="#contact" class="text-brand-600 dark:text-brand-400 hover:underline font-semibold">আবেদন করুন →</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 5. PORTFOLIO / PROJECTS SHOWCASE ==================== -->
+        <section id="portfolio" class="py-16 md:py-24 bg-white dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Header -->
+                <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
+                    <span class="text-brand-600 dark:text-brand-400 font-semibold text-sm uppercase tracking-wider">প্রজেক্ট ও পোর্টফোলিও</span>
+                    <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white">
+                        নির্বাচিত প্রজেক্ট ও ডিজিটাল সলিউশন
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-base">
+                        আমাদের তৈরি উল্লেখযোগ্য ওয়েব অ্যাপ্লিকেশন, মোবাইল অ্যাপ এবং ডিজিটাল সার্ভিস সিস্টেমগুলো দেখে নিন।
+                    </p>
+                </div>
+
+                <!-- Interactive Filter Buttons -->
+                <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-12">
+                    <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold bg-brand-600 text-white shadow-sm transition-all">
+                        সবগুলো
+                    </button>
+                    <button data-filter="web" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">
+                        ওয়েব ডেভেলপমেন্ট
+                    </button>
+                    <button data-filter="app" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">
+                        মোবাইল অ্যাপ
+                    </button>
+                    <button data-filter="eservice" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">
+                        ডিজিটাল সেবা
+                    </button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+                    
+                    <!-- Project 1 -->
+                    <div class="project-card group bg-slate-50 dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl transition-all" data-category="web">
+                        <div class="relative h-56 overflow-hidden bg-gradient-to-br from-brand-700 to-indigo-900">
+                            <img src="https://placehold.co/800x450/1e3a8a/ffffff?text=MST+Technology+Portal" 
+                                 alt="MST Technology Business Portal" 
+                                 onerror="this.style.display='none'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold bg-white/90 text-brand-700 backdrop-blur-sm">
+                                ওয়েব ডেভেলপমেন্ট
+                            </span>
+                        </div>
+                        <div class="p-6 sm:p-7">
+                            <h3 class="font-en text-xl font-bold text-slate-900 dark:text-white mb-2">MST Technology Business Portal</h3>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm mb-5 line-clamp-2">
+                                একটি পূর্ণাঙ্গ কর্পোরেট আইটি এবং ডিজিটাল সার্ভিস পোর্টাল যেখানে গ্রাহকরা অনলাইনে সার্ভিস রিকোয়েস্ট ও অ্যাপয়েন্টমেন্ট বুক করতে পারেন।
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex gap-2 font-en text-xs text-slate-500 dark:text-slate-400">
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-200/70 dark:bg-slate-800">HTML5</span>
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-200/70 dark:bg-slate-800">Tailwind</span>
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-200/70 dark:bg-slate-800">JS</span>
+                                </div>
+                                <button onclick="openProjectModal('MST Technology Business Portal', 'ওয়েব ডেভেলপমেন্ট', 'এটি MST Technology-এর অফিশিয়াল বিজনেস ও সার্ভিস ম্যানেজমেন্ট ওয়েব পোর্টাল। এতে রেসপন্সিভ ইউজার ইন্টারফেস, ডার্ক মোড, সার্ভিস ক্যাটালগ এবং তাৎক্ষণিক কাস্টমার ইনকোয়ারি সিস্টেম যুক্ত রয়েছে।', ['Responsive Web Design', 'Fast Performance', 'Interactive Service Form', 'SEO Optimized'])" 
+                                        class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold transition-colors">
+                                    বিস্তারিত দেখুন
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card group bg-slate-50 dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl transition-all" data-category="eservice">
+                        <div class="relative h-56 overflow-hidden bg-gradient-to-br from-emerald-700 to-teal-900">
+                            <img src="https://placehold.co/800x450/065f46/ffffff?text=Land+%26+Document+Helper" 
+                                 alt="Land & Document Management Helper" 
+                                 onerror="this.style.display='none'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold bg-white/90 text-emerald-700 backdrop-blur-sm">
+                                ডিজিটাল সেবা
+                            </span>
+                        </div>
+                        <div class="p-6 sm:p-7">
+                            <h3 class="font-en text-xl font-bold text-slate-900 dark:text-white mb-2">Land & Document Management Helper</h3>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm mb-5 line-clamp-2">
+                                জমির খতিয়ান, নামজারি চেকলিস্ট, জমির পরিমাপ ক্যালকুলেটর এবং দলিল ডিজিটাইজেশন ট্র্যাকিং করার একটি স্মার্ট ডিজিটাল টুল।
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex gap-2 font-en text-xs text-slate-500 dark:text-slate-400">
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-200/70 dark:bg-slate-800">E-Land</span>
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-200/70 dark:bg-slate-800">OCR</span>
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-200/70 dark:bg-slate-800">Calculator</span>
+                                </div>
+                                <button onclick="openProjectModal('Land & Document Management Helper', 'ডিজিটাল সেবা', 'সাধারণ নাগরিকদের ভূমি সংক্রান্ত হিসাব-নিকাশ (শতাংশ, কাঠা, বিঘা রূপান্তর) এবং অনলাইন নামজারি ও খাজনার প্রয়োজনীয় কাগজপত্রের চেকলিস্ট ব্যবস্থাপনার জন্য তৈরি বিশেষ ডিজিটাল সিস্টেম।', ['জমির পরিমাপ ক্যালকুলেটর', 'নামজারি ডকুমেন্ট চেকলিস্ট', 'দলিল স্ক্যান ও PDF আর্কাইভ', 'সহজ বাংলা ইন্টারফেস'])" 
+                                        class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold transition-colors">
+                                    বিস্তারিত দেখুন
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card group bg-slate-50 dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl transition-all" data-category="web">
+                        <div class="relative h-56 overflow-hidden bg-gradient-to-br from-purple-700 to-indigo-900">
+                            <img src="https://placehold.co/800x450/581c87/ffffff?text=Modern+E-Commerce+Web+App" 
+                                 alt="E-Commerce Web App" 
+                                 onerror="this.style.display='none'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold bg-white/90 text-purple-700 backdrop-blur-sm">
+                                ওয়েব ডেভেলপমেন্ট
+                            </span>
+                        </div>
+                        <div class="p-6 sm:p-7">
+                            <h3 class="font-en text-xl font-bold text-slate-900 dark:text-white mb-2">Smart E-Commerce Web App</h3>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm mb-5 line-clamp-2">
+                                স্থানীয় ও অনলাইন উদ্যোক্তাদের জন্য পণ্য প্রদর্শনী, শপিং কার্ট এবং ক্যাশ-অন-ডেলিভারি অর্ডার সিস্টেম সমৃদ্ধ আধুনিক ই-কমার্স ওয়েবসাইট।
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex gap-2 font-en text-xs text-slate-500 dark:text-slate-400">
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-200/70 dark:bg-slate-800">E-Commerce</span>
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-200/70 dark:bg-slate-800">Cart UI</span>
+                                </div>
+                                <button onclick="openProjectModal('Smart E-Commerce Web App', 'ওয়েব ডেভেলপমেন্ট', 'অনলাইন শপ ও এফ-কমার্স ব্যবসায়ীদের জন্য তৈরি মোবাইল-ফার্স্ট ই-কমার্স ওয়েব অ্যাপ্লিকেশন। কাস্টমাররা খুব সহজেই পণ্য নির্বাচন করে অর্ডার কনফার্ম করতে পারেন।', ['স্মার্ট প্রোডাক্ট ফিল্টারিং', 'ডায়নামিক শপিং কার্ট', 'মোবাইল ফ্রেন্ডলি চেকআউট', 'অর্ডার ইনভয়েস জেনারেশন'])" 
+                                        class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold transition-colors">
+                                    বিস্তারিত দেখুন
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card group bg-slate-50 dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl transition-all" data-category="app">
+                        <div class="relative h-56 overflow-hidden bg-gradient-to-br from-amber-600 to-orange-800">
+                            <img src="https://placehold.co/800x450/9a3412/ffffff?text=MST+Citizen+Utility+App" 
+                                 alt="Android Utility App" 
+                                 onerror="this.style.display='none'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold bg-white/90 text-amber-700 backdrop-blur-sm">
+                                মোবাইল অ্যাপ
+                            </span>
+                        </div>
+                        <div class="p-6 sm:p-7">
+                            <h3 class="font-en text-xl font-bold text-slate-900 dark:text-white mb-2">Android App</h3>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm mb-5 line-clamp-2">
+                                জরুরি হেল্পলাইন, সকল সরকারি ই-সেবা পোর্টাল লিংক এবং সরাসরি MST Technology সাপোর্ট চ্যাট সুবিধাসহ হালকা ও দ্রুতগতির অ্যান্ড্রয়েড অ্যাপ।
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex gap-2 font-en text-xs text-slate-500 dark:text-slate-400">
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-200/70 dark:bg-slate-800">Android</span>
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-200/70 dark:bg-slate-800">Material UI</span>
+                                </div>
+                                <button onclick="openProjectModal('Android App', 'মোবাইল অ্যাপ', 'সাধারণ স্মার্টফোন ব্যবহারকারীদের জন্য তৈরি একটি অল-ইন-ওয়ান অ্যান্ড্রয়েড ইউটিলিটি অ্যাপ, যার মাধ্যমে ভূমি সেবা, NID, জন্ম নিবন্ধন ও জরুরি সেবাসমূহ এক ক্লিকেই ব্যবহার করা যায়।', ['হালকা ও দ্রুতগতির APK', 'এক ক্লিকে সরকারি পোর্টাল এক্সেস', 'সরাসরি WhatsApp সাপোর্ট ইন্টিগ্রেশন', 'অফলাইন জরুরি নম্বর ডিরেক্টরি'])" 
+                                        class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold transition-colors">
+                                    বিস্তারিত দেখুন
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 6. SKILLS & TOOLS SECTION ==================== -->
+        <section id="skills" class="py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+                    <span class="text-brand-600 dark:text-brand-400 font-semibold text-sm uppercase tracking-wider">দক্ষতা ও টুলস</span>
+                    <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white">
+                        প্রযুক্তিগত ও পেশাদার দক্ষতা
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-base">
+                        সফটওয়্যার ডেভেলপমেন্ট থেকে শুরু করে ডিজিটাল ডকুমেন্ট ব্যবস্থাপনা—প্রতিটি ক্ষেত্রে আমার দক্ষতার চিত্র।
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                    
+                    <!-- Technical & Development Skills -->
+                    <div class="bg-white dark:bg-slate-900 p-7 sm:p-8 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+                        <div class="flex items-center gap-3 pb-2 border-b border-slate-100 dark:border-slate-800">
+                            <div class="w-10 h-10 rounded-xl bg-brand-600/10 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white">ডেভেলপমেন্ট ও মার্কেটিং</h3>
+                        </div>
+
+                        <!-- Skill Bar 1 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-2">
+                                <span class="font-en text-slate-800 dark:text-slate-200">HTML5, CSS3 & Tailwind CSS</span>
+                                <span class="font-en text-brand-600 dark:text-brand-400">95%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-brand-600 to-indigo-500 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill Bar 2 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-2">
+                                <span class="font-en text-slate-800 dark:text-slate-200">JavaScript & Interactive Web UI</span>
+                                <span class="font-en text-brand-600 dark:text-brand-400">88%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-brand-600 to-indigo-500 rounded-full" style="width: 88%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill Bar 3 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-2">
+                                <span class="font-en text-slate-800 dark:text-slate-200">Android App Development</span>
+                                <span class="font-en text-brand-600 dark:text-brand-400">85%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill Bar 4 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-2">
+                                <span class="font-en text-slate-800 dark:text-slate-200">Digital Marketing & Meta Ads</span>
+                                <span class="font-en text-brand-600 dark:text-brand-400">92%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-purple-600 to-pink-500 rounded-full" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- E-Service & Digital Operations Skills -->
+                    <div class="bg-white dark:bg-slate-900 p-7 sm:p-8 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+                        <div class="flex items-center gap-3 pb-2 border-b border-slate-100 dark:border-slate-800">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-600/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+                                <i class="fa-solid fa-server"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white">ই-সার্ভিস ও ডিজিটাল অপারেশন</h3>
+                        </div>
+
+                        <!-- Skill Bar 5 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-2">
+                                <span class="text-slate-800 dark:text-slate-200">অনলাইন পোর্টাল ম্যানেজমেন্ট (ভূমি ও নাগরিক সেবা)</span>
+                                <span class="font-en text-emerald-600 dark:text-emerald-400">98%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-emerald-600 to-green-500 rounded-full" style="width: 98%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill Bar 6 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-2">
+                                <span class="font-en text-slate-800 dark:text-slate-200">Document Digitization, PDF & OCR Processing</span>
+                                <span class="font-en text-emerald-600 dark:text-emerald-400">96%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-emerald-600 to-green-500 rounded-full" style="width: 96%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Tools Badges -->
+                        <div class="pt-2">
+                            <p class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-3">ব্যবহৃত প্রধান টুলস ও প্ল্যাটফর্ম:</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">VS Code</span>
+                                <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">Android Studio</span>
+                                <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">Git & GitHub</span>
+                                <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">Meta Business Suite</span>
+                                <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">Adobe Acrobat & OCR</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 7. CONTACT SECTION ==================== -->
+        <section id="contact" class="py-16 md:py-24 bg-white dark:bg-slate-900/50 border-t border-slate-200/70 dark:border-slate-800/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+                    <span class="text-brand-600 dark:text-brand-400 font-semibold text-sm uppercase tracking-wider">যোগাযোগ</span>
+                    <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white">
+                        যেকোনো সেবা বা পরামর্শের জন্য বার্তা পাঠান
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-base">
+                        আপনার ওয়েবসাইট, মোবাইল অ্যাপ অথবা যেকোনো ভূমি ও নাগরিক ই-সেবার প্রয়োজনে নিচের ফর্মটি পূরণ করুন অথবা সরাসরি যোগাযোগ করুন।
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+                    
+                    <!-- Left: Direct Contact Info Cards -->
+                    <div class="lg:col-span-5 space-y-5">
+                        <!-- Info Card 1: Organization -->
+                        <div class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-600 text-white flex items-center justify-center text-xl shrink-0 shadow-md">
+                                <i class="fa-solid fa-building"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase">প্রতিষ্ঠান</p>
+                                <h3 class="font-en text-lg font-bold text-slate-900 dark:text-white">MST Technology</h3>
+                                <p class="text-sm text-slate-600 dark:text-slate-400 mt-0.5">MD Rakib Hasan (Founder)</p>
+                            </div>
+                        </div>
+
+                        <!-- Info Card 2: Location -->
+                        <div class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-rose-600 text-white flex items-center justify-center text-xl shrink-0 shadow-md">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase">অবস্থান</p>
+                                <h3 class="text-lg font-bold text-slate-900 dark:text-white">জয়নগর বাজার, কাশিয়ানী, গোপালগঞ্জ।</h3>
+                                <p class="text-sm text-slate-600 dark:text-slate-400 mt-0.5">অনলাইনে সারা বাংলাদেশ থেকে সেবা গ্রহণের সুবিধা</p>
+                            </div>
+                        </div>
+
+                        <!-- Direct Quick Action Buttons (WhatsApp / Call) -->
+                        <div class="p-6 rounded-3xl bg-gradient-to-br from-brand-600 to-indigo-700 text-white shadow-xl space-y-4">
+                            <h3 class="text-lg font-bold">সরাসরি দ্রুত যোগাযোগ করুন</h3>
+                            <p class="text-sm text-brand-100">জরুরি প্রয়োজনে সরাসরি কল অথবা হোয়াটসঅ্যাপে মেসেজ দিন।</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                                <a href="https://wa.me/8801334209321" target="_blank" rel="noopener noreferrer" 
+                                   class="px-4 py-3 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-semibold text-sm flex items-center justify-center gap-2 shadow transition-all">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span>WhatsApp মেসেজ</span>
+                                </a>
+                                <a href="tel:+8801334209321" 
+                                   class="px-4 py-3 rounded-2xl bg-white text-brand-700 hover:bg-brand-50 font-semibold text-sm flex items-center justify-center gap-2 shadow transition-all">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <span>সরাসরি কল করুন</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Interactive Contact Form -->
+                    <div class="lg:col-span-7 bg-slate-50 dark:bg-slate-900 p-6 sm:p-8 md:p-10 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm">
+                        <form id="contact-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <!-- Name -->
+                                <div>
+                                    <label for="name" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">আপনার নাম *</label>
+                                    <input type="text" id="name" name="name" required placeholder="যেমন: তানভীর আহমেদ"
+                                           class="w-full px-4 py-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:ring-2 focus:ring-brand-600 focus:border-transparent outline-none transition">
+                                </div>
+
+                                <!-- Phone / Email -->
+                                <div>
+                                    <label for="contact-info" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">মোবাইল নম্বর / ইমেইল *</label>
+                                    <input type="text" id="contact-info" name="contact-info" required placeholder="017XXXXXXXX বা ইমেইল"
+                                           class="w-full px-4 py-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:ring-2 focus:ring-brand-600 focus:border-transparent outline-none transition">
+                                </div>
+                            </div>
+
+                            <!-- Service Type -->
+                            <div>
+                                <label for="service-type" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">সেবার ধরন নির্বাচন করুন *</label>
+                                <select id="service-type" name="service-type" required
+                                        class="w-full px-4 py-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:ring-2 focus:ring-brand-600 focus:border-transparent outline-none transition">
+                                    <option value="">-- একটি সেবা বেছে নিন --</option>
+                                    <option value="ওয়েবসাইট ডেভেলপমেন্ট">ওয়েবসাইট ডেভেলপমেন্ট (Web Development)</option>
+                                    <option value="অ্যান্ড্রয়েড অ্যাপ ডেভেলপমেন্ট">অ্যান্ড্রয়েড অ্যাপ ডেভেলপমেন্ট (Android App)</option>
+                                    <option value="ডিজিটাল মার্কেটিং">ডিজিটাল মার্কেটিং ও সোশ্যাল মিডিয়া</option>
+                                    <option value="ভূমি ও নাগরিক ই-সেবা">ভূমি সেবা (নামজারি, খাজনা, পর্চা, দলিল)</option>
+                                    <option value="সরকারি ও প্রাতিষ্ঠানিক আবেদন">সরকারি আবেদন (NID, জন্ম নিবন্ধন, পাসপোর্ট, e-TIN)</option>
+                                    <option value="অন্যান্য">অন্যান্য পরামর্শ</option>
+                                </select>
+                            </div>
+
+                            <!-- Message -->
+                            <div>
+                                <label for="message" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">আপনার বার্তা *</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="আপনার প্রয়োজন বা প্রজেক্ট সম্পর্কে সংক্ষেপে লিখুন..."
+                                          class="w-full px-4 py-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:ring-2 focus:ring-brand-600 focus:border-transparent outline-none transition resize-none"></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="w-full py-3.5 px-6 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-base shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2 transition-all hover:-translate-y-0.5">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>বার্তা পাঠান</span>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-slate-950 text-slate-300 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-800/80">
+                <!-- Brand -->
+                <div class="text-center md:text-left">
+                    <a href="#home" class="font-en text-2xl font-bold text-white">
+                        MST <span class="text-brand-500">Technology</span>
+                    </a>
+                    <p class="text-sm text-slate-400 mt-1">MD Rakib Hasan • ডিজিটাল আইটি ও স্মার্ট ই-সেবা কেন্দ্র, জয়নগর বাজার, কাশিয়ানী, গোপালগঞ্জ।</p>
+                </div>
+
+                <!-- Social Icons (WhatsApp, Facebook, Instagram, Email) -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/8801334209321" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-emerald-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors border border-slate-800">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                    </a>
+                    <a href="https://facebook.com/share/1B4qbR8KSR/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-brand-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors border border-slate-800">
+                        <i class="fa-brands fa-facebook-f text-lg"></i>
+                    </a>
+                    <a href="https://instagram.com/rakibmd96" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-pink-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors border border-slate-800">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                    </a>
+                    <a href="rhrakibhasan0@gmail.com" aria-label="Email" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-rose-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors border border-slate-800">
+                        <i class="fa-solid fa-envelope text-lg"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <p>&copy; <span id="year">2026</span> <span class="font-en text-slate-300 font-medium">MST Technology</span> & <span class="font-en text-slate-300 font-medium">MD Rakib Hasan</span>. সর্বস্বত্ব সংরক্ষিত।</p>
+                <div class="flex gap-5">
+                    <a href="#home" class="hover:text-slate-300 transition-colors">হোম</a>
+                    <a href="#services" class="hover:text-slate-300 transition-colors">সেবাসমূহ</a>
+                    <a href="#portfolio" class="hover:text-slate-300 transition-colors">পোর্টফোলিও</a>
+                    <a href="#contact" class="hover:text-slate-300 transition-colors">যোগাযোগ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl transform transition-all">
+            <div class="flex items-start justify-between gap-4 mb-4">
+                <div>
+                    <span id="modal-category" class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-brand-50 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 mb-2">Category</span>
+                    <h3 id="modal-title" class="font-en text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Project Title</h3>
+                </div>
+                <button onclick="closeProjectModal()" aria-label="বন্ধ করুন" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-800 dark:hover:text-white">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+            
+            <p id="modal-desc" class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed mb-5">
+                Description goes here.
+            </p>
+
+            <div class="mb-6">
+                <h4 class="text-sm font-bold text-slate-900 dark:text-white mb-2.5">প্রধান বৈশিষ্ট্যসমূহ:</h4>
+                <ul id="modal-features" class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                    <!-- Dynamic features -->
+                </ul>
+            </div>
+
+            <div class="flex items-center justify-end gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+                <button onclick="closeProjectModal()" class="px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-sm font-semibold hover:bg-slate-200 dark:hover:bg-slate-700">
+                    বন্ধ করুন
+                </button>
+                <a href="#contact" onclick="closeProjectModal()" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold">
+                    অনুরূপ প্রজেক্ট অর্ডার করুন
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== CUSTOM TOAST NOTIFICATION ==================== -->
+    <div id="toast-notification" class="fixed bottom-5 right-5 z-50 hidden max-w-sm w-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-5 py-4 rounded-2xl shadow-2xl border border-slate-700 dark:border-slate-200 flex items-start gap-3.5 transition-all duration-300">
+        <div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-brands fa-whatsapp"></i>
+        </div>
+        <div class="flex-1">
+            <h4 class="font-bold text-sm">হোয়াটসঅ্যাপ ওপেন হচ্ছে...</h4>
+            <p id="toast-message" class="text-xs text-slate-300 dark:text-slate-600 mt-1">আপনার বার্তাটি হোয়াটসঅ্যাপে পাঠানো হচ্ছে।</p>
+        </div>
+        <button onclick="hideToast()" class="text-slate-400 hover:text-white dark:hover:text-slate-900">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // Set dynamic current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // 1. Dark / Light Mode Toggle
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const htmlElement = document.documentElement;
+
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+            themeIcon.classList.replace('fa-moon', 'fa-sun');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            if (htmlElement.classList.contains('dark')) {
+                localStorage.setItem('theme', 'dark');
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+            } else {
+                localStorage.setItem('theme', 'light');
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+            }
+        });
+
+        // 2. Mobile Hamburger Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.replace('fa-xmark', 'fa-bars');
+            } else {
+                menuIcon.classList.replace('fa-bars', 'fa-xmark');
+            }
+        });
+
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.replace('fa-xmark', 'fa-bars');
+            });
+        });
+
+        // 3. Portfolio Filter Functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-brand-600', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-slate-100', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
+                });
+
+                btn.classList.remove('bg-slate-100', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
+                btn.classList.add('bg-brand-600', 'text-white', 'shadow-sm');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                projectCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // 4. Project Modal Controls
+        const projectModal = document.getElementById('project-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalCategory = document.getElementById('modal-category');
+        const modalDesc = document.getElementById('modal-desc');
+        const modalFeatures = document.getElementById('modal-features');
+
+        function openProjectModal(title, category, description, features) {
+            modalTitle.textContent = title;
+            modalCategory.textContent = category;
+            modalDesc.textContent = description;
+            
+            modalFeatures.innerHTML = '';
+            features.forEach(feat => {
+                const li = document.createElement('li');
+                li.className = 'flex items-center gap-2';
+                li.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-500"></i><span>${feat}</span>`;
+                modalFeatures.appendChild(li);
+            });
+
+            projectModal.classList.remove('hidden');
+            projectModal.classList.add('flex');
+        }
+
+        function closeProjectModal() {
+            projectModal.classList.add('hidden');
+            projectModal.classList.remove('flex');
+        }
+
+        projectModal.addEventListener('click', (e) => {
+            if (e.target === projectModal) {
+                closeProjectModal();
+            }
+        });
+
+        // 5. Contact Form Submission -> Redirect to WhatsApp
+        const contactForm = document.getElementById('contact-form');
+        const toast = document.getElementById('toast-notification');
+        const toastMessage = document.getElementById('toast-message');
+        let toastTimeout;
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const userName = document.getElementById('name').value.trim();
+            const contactInfo = document.getElementById('contact-info').value.trim();
+            const serviceType = document.getElementById('service-type').value;
+            const message = document.getElementById('message').value.trim();
+
+            // এখানে আপনার আসল WhatsApp নম্বর দিন (880 সহ)
+            const whatsappNumber = "8801334209321"; 
+
+            // হোয়াটসঅ্যাপ মেসেজ ফরম্যাট
+            const whatsappText = `*নতুন সেবার অনুরোধ (MST Technology)*\n\n` +
+                                 `👤 *নাম:* ${userName}\n` +
+                                 `📞 *যোগাযোগ:* ${contactInfo}\n` +
+                                 `🛠️ *সেবার ধরন:* ${serviceType}\n` +
+                                 `💬 *বার্তা:* ${message}`;
+
+            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappText)}`;
+
+            toastMessage.textContent = `প্রিয় ${userName}, আপনার তথ্যসহ হোয়াটসঅ্যাপ ওপেন করা হচ্ছে...`;
+            toast.classList.remove('hidden');
+
+            // নতুন ট্যাবে WhatsApp ওপেন হবে
+            window.open(whatsappUrl, '_blank');
+
+            contactForm.reset();
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                hideToast();
+            }, 5000);
+        });
+
+        function hideToast() {
+            toast.classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
