@@ -1108,48 +1108,7 @@
         function hideToast() {
             toast.classList.add('hidden');
         }
-    </script> ocument.addEventListener("DOMContentLoaded", function () {
-    const form = document.querySelector("footer form") || document.querySelector("form");
-    if (!form) return;
-
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      e.stopPropagation();
-
-      const inputs = form.querySelectorAll("input, textarea, select");
-      let name = "";
-      let phoneOrEmail = "";
-      let service = "";
-      let message = "";
-
-      inputs.forEach((el) => {
-        const key = (el.id || el.name || el.placeholder || "").toLowerCase();
-        const val = (el.value || "").trim();
-        if (!val) return;
-
-        if (key.includes("name") || key.includes("নাম")) name = val;
-        else if (key.includes("phone") || key.includes("email") || key.includes("contact") || key.includes("ফোন") || key.includes("ইমেইল")) phoneOrEmail = val;
-        else if (key.includes("service") || key.includes("সেবা")) service = val;
-        else if (el.tagName === "TEXTAREA" || key.includes("message") || key.includes("বার্তা")) message = val;
-      });
-
-      const text =
-        নতুন বার্তা (mdrakibhasan.pro.bd):\n +
-        ------------------------\n +
-        (name ? নাম: ${name}\n : "") +
-        (phoneOrEmail ? যোগাযোগ: ${phoneOrEmail}\n : "") +
-        (service ? সেবা: ${service}\n : "") +
-        বার্তা: ${message || "হ্যালো, আমি যোগাযোগ করতে চাচ্ছি।"};
-
-      const whatsappUrl = https://wa.me/8801334209321?text=${encodeURIComponent(text)};
-
-      // পপ-আপ ব্লক এড়াতে সরাসরি ও নতুন ট্যাব—দুটোর ব্যাকআপ
-      const opened = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
-      if (!opened) {
-        window.location.href = whatsappUrl;
-      }
-    });
-  });
+   
 </script>
 </body>
 </html>
