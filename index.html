@@ -1066,38 +1066,56 @@
         });
 
         // 5. Contact Form Submission -> Redirect to WhatsApp
-        const contactForm = document.getElementById('contact-form');
-        const toast = document.getElementById('toast-notification');
-        const toastMessage = document.getElementById('toast-message');
-        let toastTimeout;
+const contactForm =
+  document.getElementById("contact-form") ||
+  document.querySelector("#contact form") ||
+  document.querySelector("form");
+const toast = document.getElementById("toast-notification");
+const toastMessage = document.getElementById("toast-message");
+let toastTimeout;
 
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            
-            const userName = document.getElementById('name').value.trim();
-            const contactInfo = document.getElementById('contact-info').value.trim();
-            const serviceType = document.getElementById('service-type').value;
-            const message = document.getElementById('message').value.trim();
+if (contactForm) {
+  contactForm.addEventListener("submit", (e) => {
+    e.preventDefault();
 
-            // এখানে আপনার আসল WhatsApp নম্বর দিন (880 সহ)
-            const whatsappNumber = "8801334209321"; 
+    const nameEl = contactForm.querySelector("#name, [name='name']");
+    const contactEl = contactForm.querySelector("#contact-info, [name='contact-info'], #contact, #phone, #email");
+    const serviceEl = contactForm.querySelector("#service-type, [name='service-type'], #service");
+    const messageEl = contactForm.querySelector("#message, [name='message']");
 
-            // হোয়াটসঅ্যাপ মেসেজ ফরম্যাট
-            const whatsappText = `*নতুন সেবার অনুরোধ (MST Technology)*\n\n` +
-                                 `👤 *নাম:* ${userName}\n` +
-                                 `📞 *যোগাযোগ:* ${contactInfo}\n` +
-                                 `🛠️ *সেবার ধরন:* ${serviceType}\n` +
-                                 `💬 *বার্তা:* ${message}`;
+    const userName = nameEl ? nameEl.value.trim() : "";
+    const contactInfo = contactEl ? contactEl.value.trim() : "";
+    const serviceType = serviceEl ? serviceEl.value.trim() : "";
+    const message = messageEl ? messageEl.value.trim() : "";
 
-            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappText)}`;
+    const whatsappNumber = "8801334209321";
 
-            toastMessage.textContent = `প্রিয় ${userName}, আপনার তথ্যসহ হোয়াটসঅ্যাপ ওপেন করা হচ্ছে...`;
-            toast.classList.remove('hidden');
+    const whatsappText =
+      *নতুন সেবার অনুরোধ (MST Technology)*\n\n +
+      👤 *নাম:* ${userName || "উল্লেখ নেই"}\n +
+      📞 *যোগাযোগ:* ${contactInfo || "উল্লেখ নেই"}\n +
+      🛠️ *সেবার ধরন:* ${serviceType || "উল্লেখ নেই"}\n +
+      💬 *বার্তা:* ${message || "যোগাযোগ করতে চাচ্ছি"};
 
-            // নতুন ট্যাবে WhatsApp ওপেন হবে
-            window.open(whatsappUrl, '_blank');
+    const whatsappUrl = https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappText)};
 
-            contactForm.reset();
+    if (toastMessage && toast) {
+      toastMessage.textContent = প্রিয় ${userName || "গ্রাহক"}, আপনার তথ্যসহ হোয়াটসঅ্যাপ ওপেন করা হচ্ছে...;
+      toast.classList.remove("hidden");
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        if (typeof hideToast === "function") hideToast();
+      }, 3000);
+    }
+
+    const opened = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    if (!opened) {
+      window.location.href = whatsappUrl;
+    }
+
+    contactForm.reset();
+  });
+}
 
             clearTimeout(toastTimeout);
             toastTimeout = setTimeout(() => {
