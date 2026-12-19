@@ -1108,36 +1108,8 @@
         function hideToast() {
             toast.classList.add('hidden');
         }
-   <script>
-document.addEventListener("submit", function (e) {
-  var form = e.target;
-  if (!form || form.tagName !== "FORM") return;
+  
 
-  e.preventDefault();
-  e.stopImmediatePropagation();
-
-  var nameEl = form.querySelector("#name, [name='name'], [name='full-name'], [name='full_name']");
-  var contactEl = form.querySelector("#contact-info, #contact, #phone, #email, [name='contact-info'], [name='contact'], [name='phone'], [name='email']");
-  var serviceEl = form.querySelector("#service-type, #service, [name='service-type'], [name='service']");
-  var messageEl = form.querySelector("#message, [name='message']");
-
-  var name = nameEl ? nameEl.value.trim() : "";
-  var contact = contactEl ? contactEl.value.trim() : "";
-  var service = serviceEl ? serviceEl.value.trim() : "";
-  var message = messageEl ? messageEl.value.trim() : "";
-
-  var lines = [
-    "নতুন বার্তা (mdrakibhasan.pro.bd)",
-    name ? "নাম: " + name : "",
-    contact ? "যোগাযোগ: " + contact : "",
-    service ? "সেবা: " + service : "",
-    "বার্তা: " + (message || "যোগাযোগ করতে চাচ্ছি")
-  ].filter(Boolean);
-
-  var url = "https://wa.me/8801334209321?text=" + encodeURIComponent(lines.join("\n"));
-  window.open(url, "_blank", "noopener,noreferrer") || (window.location.href = url);
-}, true);
-</script>
 </script>
 </body>
 </html>
